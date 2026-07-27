@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ankit Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+
+        }
+
+        body {
+            background-color: rgba(48, 48, 48, 0.952);
+            margin-right: 15px;
+            margin-left: 13px;
+            scrollbar-width: none;
+
+
+        }
+
+        /* body #home-page #servise-page #my-projects #contact-me .feedback{
+        
+        } */
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        header {
+            height: 56px;
+            width: 100%;
+            background-color: rgb(1, 11, 15);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-top-left-radius: 1rem;
+            border-top-right-radius: 1rem;
+
+        }
+
+        .portfolio {
+            float: left;
+            color: transparent;
+            background: linear-gradient(to right, #df0e35, #b400ff, #0b88eb);
+            -webkit-background-clip: text;
+            font-size: 28px;
+            font-weight: bold;
+            margin-top: 10px;
+            margin-left: 25px;
+            cursor: pointer;
+        }
+
+
+        li:hover {
+            color: #0b88eb;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            float: right;
+            gap: 70px;
+            margin-top: 16px;
+            margin-right: 12px;
+            cursor: pointer;
+            color: #fff;
+        }
+
+        header nav ul li {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        header nav ul a {
+            text-decoration: none;
+            color: #fff;
+        }
+
+
+        #home-page {
+            height: 90.9vh;
+            width: 100%;
+            background-color: black;
+            color: #fff;
+            border-bottom-left-radius: 1rem;
+            border-bottom-right-radius: 1rem;
+            box-shadow: 3px 9px 11px rgb(19, 18, 18);
+
+        }
+
+        .father {
+            display: flex;
+        }
+
+        #home-page .hp {
+            height: 75vh;
+            width: 130vh;
+        }
+
+        #home-page .mg {
+            height: 75vh;
+            width: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+
+        #home-page .hp h1 {
+            margin-top: 112px;
+            margin-left: 80px;
+            color: rgb(236, 112, 11);
+
+
+        }
+
+        #home-page .hp span {
+            background: linear-gradient(to right, #df0e35, #b400ff, #0b88eb);
+            color: transparent;
+            -webkit-background-clip: text;
+        }
+
+        #home-page .hp p {
+            margin-left: 80px;
+            font-size: 21px;
+            margin-top: 30px;
+            /* color: #0b88eb; */
+            color: transparent;
+            background: linear-gradient(to right, #4c00ff, #0b88eb);
+            -webkit-background-clip: text;
+            font-weight: bold;
+
+        }
+
+        .circle {
+            height: 75vh;
+            width: 75vh;
+            background-color: rgb(17, 218, 245);
+            border-radius: 50%;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            box-shadow: -2px -17px 141px rgb(7 247 181);
+            margin-top: 70px;
+        }
+
+        .icons {
+            margin-left: 58px;
+            margin-top: 1rem;
+
+        }
+
+        .icons i {
+            margin-left: 20px;
+            font-size: 2rem;
+            /* color: #0b88eb; */
+            background: linear-gradient(to right, #df0e35, #b400ff, #0b88eb);
+            -webkit-background-clip: text;
+            color: transparent;
+            cursor: pointer;
+
+        }
+
+        .icons button {
+            height: 42px;
+            width: 144px;
+            background-color: #0b88eb;
+            border-radius: 30px;
+            border: none;
+            outline: none;
+            margin-left: 75px;
+            cursor: pointer;
+            color: #fff;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+
+        #service-page {
+            height: 90.9vh;
+            width: 100%;
+            background-color: black;
+            color: #fff;
+            overflow: hidden;
+            margin-top: 1rem;
+            border-radius: 1rem;
+            box-shadow: 3px 9px 11px rgb(19, 18, 18);
+        }
+
+        #service-page h2 {
+            text-align: center;
+            color: #0b7feb;
+            margin-top: 2rem;
+        }
+
+        .elements {
+            display: flex;
+            padding-top: 1rem;
+            /* overflow: scroll; */
+
+        }
+
+        .elements img {
+            height: 450px;
+            width: 358px;
+            margin-left: rem;
+
+
+        }
+
+        #my-projects {
+            height: 90.9vh;
+            width: 100%;
+            background-color: black;
+            color: #fff;
+            /* overflow: hidden; */
+            margin-top: 1rem;
+            border-radius: 1rem;
+            box-shadow: 3px 9px 11px rgb(19, 18, 18);
+
+        }
+
+        #my-projects h2 {
+            text-align: center;
+            color: #eb830b;
+            margin-top: 1rem;
+        }
+
+        .projects {
+            display: flex;
+            padding-top: 1rem;
+        }
+
+        .projects img {
+            height: 450px;
+            width: 358px;
+            cursor: pointer;
+            border: 1px solid #eb830b;
+            border-radius: 10px;
+            margin-left: 1rem;
+            overflow: scroll;
+            transition: transform 0.4s ease;
+
+        }
+
+        .projects img:hover {
+            transform: translateY(-10px);
+        }
+
+        #feedback-info {
+            height: 90.9vh;
+            width: 100%;
+            color: #fff;
+            position: relative;
+            background-color: black;
+            border-radius: 1rem;
+            box-shadow: 3px 9px 11px rgb(19, 18, 18);
+            margin-top: 1rem;
+
+
+
+        }
+
+        #feedback-info h1 {
+            text-align: center;
+            color: transparent;
+            background: linear-gradient(to right, #4c00ff, #0b88eb);
+            -webkit-background-clip: text;
+            /* margin-top: 20px; */
+            position: absolute;
+            top: 40px;
+            left: 15rem;
+
+
+        }
+
+        /* javascript Element Design */
+        #box-container {
+            min-width: 20rem;
+            overflow: auto;
+            display: flex;
+            scrollbar-width: none;
+        }
+
+        #box {
+            height: 200px;
+            width: 300px;
+            margin-top: 10rem;
+            flex-shrink: 0;
+            border-radius: 30px;
+            background-color: #242225f0;
+            margin-left: 20px;
+            display: flex;
+            position: relative;
+
+
+        }
+
+        #name {
+            color: #00f1ff;
+            margin-top: 20px;
+            margin-left: 10px;
+            font-size: 20px;
+
+        }
+
+        #name-boxa {
+            height: 32px;
+            width: 244px;
+            margin-top: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        #logo {
+            height: 50px;
+            width: 50px;
+            border-radius: 30px;
+            margin-left: 15px;
+            margin-top: 15px;
+            background-color: #f76e11;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bolder;
+        }
+
+        #para {
+            position: absolute;
+            top: 70px;
+            left: 18px;
+            color: #f7f4f9b5;
+        }
+
+        #contact-me {
+            height: 90.9vh;
+            width: 100%;
+            background-color: black;
+            color: #fff;
+            overflow: hidden;
+            margin-top: 1rem;
+            border-radius: 1rem;
+            box-shadow: 3px 9px 11px rgb(19, 18, 18);
+        }
+
+        #contact-me h2 {
+            text-align: center;
+            color: #0b99eb;
+            margin-top: 1rem;
+        }
+
+        .map img {
+            height: 507px;
+            margin-left: 4px;
+        }
+
+        .form {
+            display: flex;
+            gap: 4rem;
+        }
+
+        .form-info {
+            margin-top: 2rem;
+            display: flex;
+            flex-direction: column;
+            margin-left: -50px;
+
+
+        }
+
+        .form-info input {
+            height: 42px;
+            width: 480px;
+            margin: 12px;
+            background: none;
+            outline: none;
+            border: none;
+            border: 1px solid #0b88eb;
+            border-radius: 30px;
+            color: #fff;
+            /* font-size: 20px; */
+
+        }
+
+        button {
+            height: 50px;
+            width: 480px;
+            margin: 12px;
+            background: none;
+            outline: none;
+            border: none;
+            border: 1px solid #0b88eb;
+            border-radius: 30px;
+            color: #fff;
+            font-size: 20px;
+            background-color: #0b88eb;
+            cursor: pointer;
+        }
+
+        #in {
+            height: 100px;
+            width: 480px;
+        }
+
+        .greet {
+            height: 55px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: black;
+            border-bottom-left-radius: 1rem;
+            border-bottom-right-radius: 1rem;
+            box-shadow: 3px 9px 11px rgb(19, 18, 18);
+        }
+
+        .greet h2 {
+            /* color: #fff; */
+            color: transparent;
+            display: flex;
+            background: linear-gradient(to right, #4c00ff, #0b88eb);
+            -webkit-background-clip: text;
+        }
+
+
+
+        .feedback {
+            height: 90.9vh;
+            width: 100%;
+            background-color: black;
+            color: #fff;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            margin-top: 1rem;
+            border-top-left-radius: 1rem;
+            border-top-right-radius: 1rem;
+
+        }
+
+        .feedback h1 {
+            position: absolute;
+            top: 0;
+            text-align: center;
+            margin-top: 20px;
+            color: transparent;
+            background: linear-gradient(to right, #4c00ff, #0b88eb);
+            -webkit-background-clip: text;
+            align-items: flex-start;
+        }
+
+        .feedback .f-box {
+            height: 400px;
+            width: 400px;
+            border: 1px solid #0b99eb;
+            display: flex;
+            justify-content: center;
+            border-radius: 20px;
+            flex-direction: column;
+            position: absolute;
+            right: 145px;
+
+        }
+
+        #feed {
+            /* border: none; */
+            outline: none;
+            border: 1px solid #0b99eb;
+            border-radius: 10px;
+            width: 380px;
+            height: 170px;
+            margin: 10px;
+            background-color: black;
+            color: #eb830b;
+
+
+
+        }
+
+        .feedback .f-box #fn,
+        #username {
+            margin: 10px;
+            border-radius: 10px;
+            outline: none;
+            height: 34px;
+            width: 380px;
+            background-color: black;
+            border: 1px solid #0b99eb;
+            color: #eb830b;
+
+        }
+
+        .f-box #Send {
+            height: 50px;
+            width: 375px;
+        }
+
+        .img-area img {
+            height: 43rem;
+            width: 60rem;
+            margin-right: 20rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="portfolio">Portfolio</div>
+        <nav>
+            <ul>
+                <a href="#home-page">
+                    <li>Home</li>
+                </a>
+                <a href="#home-page">
+                    <li>About</li>
+                </a>
+                <a href="#service-page">
+                    <li>Service</li>
+                </a>
+                <a href="#my-projects">
+                    <li>My Projects</li>
+                </a>
+                <a href="#contact-me">
+                    <li>Contact</li>
+                </a>
+            </ul>
+        </nav>
+    </header>
+    <div id="home-page">
+        <div class="father">
+            <div class="hp">
+                <h1>Hi,I'm <span class="auto"></span></h1>
+                <p> I am a passionate frontend developer who loves creating
+                    modern and responsive websites using HTML, CSS and JavaScript.
+                    I also enjoy content creation and designing attractive user interfaces.</p>
+                <div class="icons">
+                    <i class="fa-brands fa-facebook-f fb-icon"></i>
+                    <a href="https://www.instagram.com/aiweaveankit?igsh=ZGQ2NXlpdWVyano2"><i
+                            class="fa-brands fa-instagram insta-icon"></i></a>
+                    <a href="https://www.linkedin.com/in/ankit-yadav-a73070370/"><i
+                            class="fa-brands fa-linkedin-in linkedin-icon"></i></a>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bookspray5523@gmail.com" target="_blank"><!-- Envelope icon -->
+                        <i class="fa-solid fa-envelope"></i></a>
+                    <a href="https://github.com/Ankit-1233"> <i class="fa-brands fa-github"></i></a>
+                    <a href="#contact-me"><button>Contact</button></a>
+
+                </div>
+            </div>
+            <div class="mg">
+                <div class="circle">
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="service-page">
+        <h2>My skills</h2>
+        <marquee behavior="alternate" direction="right" scrollamount="1">
+            <div class="elements">
+                <div class="html"><img src="image/HTML.png" alt=""></div>
+                <div class="css"><img src="image/CSS.png" alt=""></div>
+                <div class="js"><img src="image/JS.png" alt=""></div>
+                <div class="content-creator"><img src="image/Content.png" alt=""></div>
+                <div class="ai"><img src="image/ChatGPT Image May 26, 2026, 08_19_51 PM.png" alt=""></div>
+        </marquee>
+    </div>
+
+    <div id="my-projects">
+        <h2>My Projects</h2>
+        <div class="projects">
+            <a href="https://ankit-project-eight.vercel.app/">
+                <div class="html"><img src="image/amajo.png" alt=""></div>
+            </a>
+            <a href="https://ankit-two-good-project-gx5d.vercel.app/"> <img src="image/two.png" alt=""></a>
+            <img src="image/qr.png" alt="">
+            <a href="https://ankityadav-project.vercel.app/"><img src="image/weather.png" alt=""></a>
+        </div>
+    </div>
+
+
+
+
+    <div id="feedback-info">
+        <h1>See what professionals are saying about my portfolio</h1>
+        <div id="box-container">
+
+        </div>
+    </div>
+
+
+
+
+
+    <div id="contact-me">
+        <h2>CONTACT ME</h2>
+        <div class="form">
+            <div class="map">
+                <img src="image/GPT 3.png" alt="">
+            </div>
+            <div class="form-info">
+                Name
+                <input type="text">
+                E-mail
+                <input type="email">
+                Number
+                <input type="number">
+                Description
+                <input id="in" type="text">
+                <button id="btn">SEND</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="feedback">
+        <h1>Share your feedback</h1>
+        <div class="img-area">
+            <img src="image/GPT2.png" alt="">
+        </div>
+        <div class="f-box">
+            <input id="fn" type="text" placeholder="Enter first letter of your name">
+            <input id="username" type="text" placeholder="Enter your name">
+            <input id="feed" type="text" placeholder="Enter your feedback">
+            <button id="Send">Send feedback</button>
+        </div>
+    </div>
+
+    <div class="greet">
+        <h2>Thankyou For Visiting,
+            <div class="name"></div>
+        </h2>
+    </div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <script>
+        new Typed(".auto", {
+            strings: ['Ankit', "Frontend Developer", "Web Designer", "JS Developer", "Content-creator"],
+            typeSpeed: 30,
+            backSpeed: 60,
+            loop: true
+        });
+
+
+       
+
+
+        let button = document.getElementById('btn');
+        button.addEventListener('click', () => {
+            alert('This feature is not available currently, Go to home Page, try to contact with Gmail or Instagram')
+        })
+        // // let name = prompt('Enter your name ');
+        // let name1 = document.querySelector('.name');
+        // name1.innerHTML = username
+
+
+        let feedback = document.querySelector('.feedback');
+        let Firstname = document.getElementById('fn');
+        let username = document.getElementById('username');
+        let feed = document.getElementById('feed');
+        let Send = document.getElementById('Send');
+        //feedback information 
+        let boxcontainer = document.getElementById('box-container');
+
+
+
+
+        // Send.addEventListener('click', () => {
+        //     // user feedback information will be stored in this
+        //     let box = document.createElement('div');
+        //     box.id = 'box';
+        //     boxcontainer.appendChild(box);
+        //     //user first letter of name
+        //     let logo = document.createElement('div');
+        //     logo.id = 'logo'
+        //     box.appendChild(logo)
+        //     //   // username
+        //     namebox = document.createElement('div');
+        //     namebox.id = 'name-boxa'
+        //     box.appendChild(namebox)
+        //     let h6 = document.createElement('h6');
+        //     h6.id = 'name'
+        //     namebox.appendChild(h6)
+        //     //   //user feedback
+        //     let p = document.createElement('p');
+        //     box.appendChild(p);
+
+
+        //     logo.innerHTML = Firstname.value
+        //     h6.innerHTML = username.value
+        //     p.innerHTML = feed.value
+
+
+        // })
+
+
+
+        Send.addEventListener('click', () => {
+            if (Firstname.value === "" || username.value === "" || feed.value === "") {
+                alert('Please enter data in all boxes')
+                return
+            }
+            window.location.reload()
+            let data = {
+                logo: Firstname.value,
+                username: username.value,
+                feedback: feed.value
+            };
+
+            // Purane data ko lo
+            let feedbacks = JSON.parse(localStorage.getItem('feedbacks')) || [];
+
+            // Naya data add karo
+            feedbacks.push(data);
+
+            // Save karo
+            localStorage.setItem('feedbacks', JSON.stringify(feedbacks));
+
+        });
+        window.addEventListener('DOMContentLoaded', () => {
+            let feedbacks = JSON.parse(localStorage.getItem('feedbacks')) || [];
+
+            feedbacks.forEach(item => {
+
+                let box = document.createElement('div');
+                box.id = 'box';
+                boxcontainer.appendChild(box);
+
+                let logo = document.createElement('div');
+                logo.id = 'logo';
+                logo.textContent = item.logo;
+                box.appendChild(logo);
+
+                let namebox = document.createElement('div');
+                namebox.id = 'name-boxa';
+                box.appendChild(namebox);
+
+                let h6 = document.createElement('h6');
+                h6.id = 'name';
+                h6.textContent = item.username;
+                namebox.appendChild(h6);
+
+                let p = document.createElement('p');
+                p.id = 'para'
+                p.textContent = item.feedback;
+                box.appendChild(p);
+            });
+        });
+    </script>
+</body>
+
+</html>
